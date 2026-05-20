@@ -6,6 +6,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body class="bg-amber-50 text-gray-800">
+    <!-- navbar -->
     <nav class="bg-white shadow-md sticky top-0 z-10 ">
       <div class="container mx-auto px-4 py-3 flex items-center justify-evenly">
         <a href="#" class="text-3xl font-bold text-amber-600">Bella Bites</a>
@@ -18,6 +19,7 @@
         <a href="#" class="bg-amber-600 text-white px-4 py-2 rounded hover:bg-amber-700 hidden md:block">book Now</a>
       </div>
     </nav>
+    <!-- section 1 -->
     <section class="max-w-6xl mx-auto px-4 py-20 flex flex-col md:flex-row"><div class="md:w-1/2 mb-10 md:mb-0">
       <h2 class="text-4xl md:text-5xl font-bold">Taste the Difference at<span class="text-amber-600"> Bella Bites</span></h2>
       <p class="mt-6 text-lg text-gray-600">Fresh ingredients, family recipes, and a cozy atmosphere in the heart of Amritsar. Come hungry, leave happy.</p>
@@ -28,8 +30,166 @@
     </div>
     <div class="md:w-1/2 p-1">
       <img src="photo-1517248135467-4c7edcad34c4.jpg" class="rounded-xl shadow-1g ">
+
+      <!-- Section 2 -->
       
     </section>
+    <section class=" bg-white px-4 py-20 flex flex-row items-center md:flex-col">
+      <div class="md:w-6xl mb-10 md:mb-0">
+        <h3 class="font-bold text-3xl mb-13 text-center">Popular Dishes</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- Dish 1 -->
+        <div class="bg-amber-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+          <img src="butter-chicken.jpeg"class="w-full h-50 object-cover"">
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Butter Chicken</h4>
+            <p class="text-gray-600 mb-4">Creamy, rich, and cooked to perfection with our secret spice blend.</p>
+            <p class="text-amber-600 font-bold text-lg">₹350</p>
+          </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="bg-amber-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+          <img src="photo-1589302168068-964664d93dc0.jpg" class="w-full h-50 object-cover">
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Paneer Tikka</h4>
+            <p class="text-gray-600 mb-4">Smoky grilled cottage cheese with mint chutney. A crowd favorite.</p>
+            <p class="text-amber-600 font-bold text-lg">₹280</p>
+          </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="bg-amber-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+          <img src="Gulab-Jamun-Recipe-Piping-Pot-Curry-500x500.webp" class="w-full h-50 object-cover">
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Gulab Jamun</h4>
+            <p class="text-gray-600 mb-4">Soft, syrupy, and served warm. The perfect sweet ending.</p>
+            <p class="text-amber-600 font-bold text-lg">₹120</p>
+          </div>
+        </div>
+
+      </div>
+          
+        </div>
+      </div>
       
+    </section>
+    <!-- Section 3 -->
+    <section class="max-w-6xl mx-auto px-4 py-20 flex flex-row md:flex flex-col"> 
+      <div class="text-center mb-10 w-1/2 h-auto"><img src="photo-1559339352-11d035aa65de.jpg" class="mx-auto rounded-xl w-150 h-auto object-cover mb-4">
+      </div>
+      <div  class=" mb-10 w-1/2 mx-10 my-30">
+        <h2 class="font-bold text-3xl mb-6">Our story</h2>
+        <P class="mb-3 text-l">Started in 2018 by the Sharma family, Bella Bites brings authentic Punjabi flavors with a modern twist. We believe good food starts with good ingredients and lots of love.</P>
+
+       <p>Every dish is made fresh daily. No preservatives, no shortcuts. Just honest food that reminds you of home.</p>
+      </div>
+      </section>
+
+      <!-- section 4 -->
+
+        <section id="contact" class="bg-amber-600 text-white py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-4">Book Your Table</h3>
+      <p class="text-lg text-center mb-10 text-amber-100">Mall Road, Amritsar, Punjab | Open 11am to 11pm daily</p>
+      
+      <form class="max-w-2xl mx-auto bg-white text-gray-800 p-8 rounded-xl ">
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label for="name" class="block text-sm font-semibold mb-2">Full Name</label>
+            <input type="text" id="name" name="name" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none" placeholder="Navjot Singh">
+          </div>
+          <div>
+            <label for="phone" class="block text-sm font-semibold mb-2">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none" placeholder="+91 98524 XXXXX">
+          </div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label for="date" class="block text-sm font-semibold mb-2">Date</label>
+            <input type="date" id="date" name="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none">
+          </div>
+          <div>
+            <label for="guests" class="block text-sm font-semibold mb-2">Guests</label>
+            <select id="guests" name="guests" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none">
+              <option>Select</option>
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3 to 4 People</option>
+              <option >5+ People</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mb-6">
+
+          <label for="message" class="block text-sm font-semibold mb-2">Special Request</label>
+
+          <textarea id="message" name="message" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none" placeholder="Birthday, anniversary, window seat...">
+          </textarea>
+
+        </div>
+
+        <button type="submit" class="w-full bg-amber-600 text-white py-3 rounded-lg font-bold text-lg hover:bg-amber-700 transition">
+          Reserve Table
+        </button>
+        <p class=" text-center mt-4">We will call you to confirm your booking</p>
+      </form>
+    </div>
+   </section>
+                <!-- footer -->
+    <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        
+        <!-- Column 1: Brand -->
+        <div>
+          <h4 class="text-2xl font-bold text-amber-500 mb-4">Bella Bites</h4>
+          <p class="text-sm text-gray-400">
+            Authentic Punjabi flavors with a modern twist. Made fresh daily in Amritsar since 2018.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h5 class="font-bold text-white mb-4">Quick Links</h5>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-amber-600">Home</a></li>
+            <li><a href="#" class="hover:text-amber-600">Menu</a></li>
+            <li><a href="#" class="hover:text-amber-600">About Us</a></li>
+            <li><a href="#" class="hover:text-amber-600">Book Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-4">Contact</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li>Mall Road, Amritsar, Punjab</li>
+            <li>+91 98765 12345</li>
+            <li>hello@bellabites.in</li>
+            <li>11am to 11pm, All Days</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-xl text-white mb-4">follow us</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+             <li class="hover:text-amber-600">Facebook</li>
+            <li class="hover:text-amber-600">Instagram</li>
+            <li class="hover:text-amber-600">Twitter</li>
+          
+          </ul>
+
+        </div>
+        <br>
+      
+    </div>
+    <hr class="border-gray-800">
+      <div class="  bg-gray-900 pt-6 text-sm text-gray-500 text-center flex justify-center content-center">
+        <p>© 2026 Bella Bites. All rights reserved. | Made with love in Amritsar</p>
+      </div>
+  </footer>
+     
   </body>
 </html>
